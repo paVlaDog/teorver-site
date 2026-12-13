@@ -17,4 +17,4 @@ mkdocs serve
 
 Сайт: [https://pavladog.github.io/teorver-site/](https://pavladog.github.io/teorver-site/). Локально: [http://127.0.0.1:8000](http://127.0.0.1:8000).
 
-Исходный Word-файл не менялся: `../teorver-other/Теорвер План y2025.docx`.
+Исходный Word-файл не менялся: `D:\All\Tea\PrababilityTheory\y2025\teorver-other\Теорвер План y2025.docx`.
